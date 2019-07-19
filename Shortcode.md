@@ -8,8 +8,7 @@ Supported attributes:
 1. **icon** - name of icon file without extension provided in *icons* subdirectory of plugin;
 2. **animation** - name of supported animation / mode (hover, click, morph, morph-two-way, loop, auto);
 3. **palette** - optional colors replacements for icon (every icons have list of colors, here you can provide new one in hex format with ";" separator);
-4. **resize** - enable additional element style with new size;
-5. **iconSize** - new icon size (in pixels); our element supports only square icons; 
+4. **size** - new icon size (in pixels); our element supports only square icons; 
 
 ## New palette
 ```php
