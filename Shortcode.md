@@ -9,6 +9,7 @@ Supported attributes:
 2. **animation** - name of supported animation / mode (hover, click, morph, morph-two-way, loop, auto);
 3. **palette** - optional colors replacements for icon (every icons have list of colors, here you can provide new one in hex format with ";" separator);
 4. **size** - new icon size (in pixels); our element supports only square icons; 
+5. **class** - class name which will be added to icon element; 
 
 ## New palette
 ```php
